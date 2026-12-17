@@ -1,6 +1,6 @@
 # cozyfounder
 
-*Business, but cozy.* Eleven skills that test a business before you launch it. A
+*Business, but cozy.* Twelve skills that test a business before you launch it. A
 companion plugin to [cozypowers](../README.md), living in the same marketplace and
 built to the same rules:
 
@@ -20,6 +20,7 @@ by Jake Schincariol (MIT). See [CREDITS.md](CREDITS.md) for what changed and why
 
 | Skill | Role | What it does |
 | --- | --- | --- |
+| `cozy-founder-ceo` | CEO | Reviews a design, plan or build (fit, cost, numbers, trust, honesty, resilience) and settles product questions by weighing three options; verdict plus the questions you must answer. Also the `ceo` agent |
 | `cozy-founder-board` | Board of directors | Three lenses (Offers, Monopoly, Product) score the idea, name what would kill it and vote |
 | `cozy-founder-competitors` | Competitor scout | Direct, indirect and substitute competitors with prices, positioning and complaints, every fact linked |
 | `cozy-founder-consumer` | Consumer panel | 20 simulated buyers by default (100 on request), each an isolated sub-agent; tallies who buys and why |
@@ -77,7 +78,9 @@ cozyfounder/
 ├── .claude-plugin/plugin.json      # Claude Code manifest
 ├── plugin.json                     # Antigravity manifest
 ├── README.md  CREDITS.md
+├── agents/ceo.md                   # the CEO as an independent, read-only agent
 └── skills/
+    ├── cozy-founder-ceo/           SKILL.md, NOTICE.md
     ├── cozy-founder-board/         SKILL.md, lenses.md
     ├── cozy-founder-competitors/   SKILL.md
     ├── cozy-founder-consumer/      SKILL.md, dealing.md, brief-template.md,

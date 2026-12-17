@@ -9,7 +9,7 @@ Third-party plugins can ship session hooks, shell scripts, and telemetry that ex
 - **Zero executable code.** No hooks, no scripts, no binaries. Every file is markdown, inert CSV data, or a small JSON manifest - nothing that can run.
 - **Zero network calls.** Nothing phones home, ever.
 - **Zero dependencies.** Nothing is downloaded at install or run time.
-- **Auditable in minutes.** Eleven skills, ten commands, two small manifests. Read it all before installing - please do.
+- **Auditable in minutes.** Twelve skills, ten commands, one agent, two small manifests. Read it all before installing - please do.
 
 ## What's inside
 
@@ -27,6 +27,7 @@ The workflow, end to end:
 | (when things break) | `systematic-debugging` | `/debug` |
 | (when "done" must be proven) | `unlazy` | `/unlazy` |
 | (when a claim needs checking) | `validating-claims` | `/validate-claim` |
+| (when people will read it) | `writing-ux-copy` | - |
 | 5. Land it | `shipping` | `/ship` |
 
 `shaping-specs` is optional - it earns its keep on features big enough that "what exactly are we building" deserves its own written answer. Small changes can go straight from `/brainstorm` to `/plan`.
@@ -57,6 +58,14 @@ never cut, and deliberate shortcuts are marked `ponytail:` so `shipping` can lis
 A markdown-only rewrite of the idea behind [ponytail](https://github.com/DietrichGebert/ponytail),
 minus its SessionStart hook; see `skills/ponytail/NOTICE.md`.
 
+`writing-ux-copy` drafts and reviews the words people read - buttons, errors, empty
+states, store listings, release notes, privacy text - against four standards
+(purposeful, concise, conversational, clear), proven message patterns, length guides
+and the project's voice guide, and checks that every promise matches the build. The
+`content-writer` agent (`agents/content-writer.md`) runs it as an independent,
+read-only reviewer. A clean-room rewrite of [ux-writing-skill](https://github.com/content-designer/ux-writing-skill)
+(MIT) and Anthropic's `ux-copy` skill (Apache-2.0); see `skills/writing-ux-copy/NOTICE.md`.
+
 Design principles baked in: designs approved before code, plans in 2-15 minute tasks that each end green and committed, RED-GREEN-REFACTOR with the watch-it-fail rule, root cause before fixes, evidence before completion claims, and checkpoints so work is resumable across short solo-dev sessions.
 
 ### Companion plugin: cozydesign
@@ -65,7 +74,7 @@ This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optiona
 
 ### Companion plugin: cozyfounder
 
-**[cozyfounder](cozyfounder/README.md)** is a second optional plugin: eleven skills that test a business before you launch it - a board of three framework lenses, a competitor scout, a simulated buyer panel, pricing, the offer, a CFO, marketing, brand, operations, a launch plan and a business plan with a verdict decided by fixed checks. A markdown-only, hardened recreation of [The Founder skill](https://github.com/Jakeschincariol/founder-skill) (MIT); its Python tools became written procedures the agent follows by hand. It also installs as an Antigravity plugin. `/plugin install cozyfounder@cozypowers`.
+**[cozyfounder](cozyfounder/README.md)** is a second optional plugin: twelve skills that test a business before you launch it - a CEO who reviews releases and settles product questions (also as a `ceo` agent), a board of three framework lenses, a competitor scout, a simulated buyer panel, pricing, the offer, a CFO, marketing, brand, operations, a launch plan and a business plan with a verdict decided by fixed checks. A markdown-only, hardened recreation of [The Founder skill](https://github.com/Jakeschincariol/founder-skill) (MIT); its Python tools became written procedures the agent follows by hand. It also installs as an Antigravity plugin. `/plugin install cozyfounder@cozypowers`.
 
 Deliberately **not** included from the original inspiration: subagent-driven development with parallel agent dispatch and two-stage review, git-worktree parallelism, and the meta skill-authoring system. Those earn their keep on teams running long autonomous sessions; for one developer they are mostly ceremony. Add them later if you feel the absence.
 

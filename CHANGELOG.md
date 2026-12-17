@@ -5,6 +5,16 @@ All notable changes to cozypowers are documented here.
 ## [Unreleased]
 
 ### Added
+- `writing-ux-copy` skill and `content-writer` agent - draft and review the words
+  people read against four standards, message patterns, length guides, the voice
+  guide and honesty checks. Clean-room rewrite of content-designer/ux-writing-skill
+  (MIT) and anthropics/knowledge-work-plugins `ux-copy` (Apache-2.0). See
+  `skills/writing-ux-copy/NOTICE.md`.
+- `cozyfounder`: `cozy-founder-ceo` skill and `ceo` agent - a founder-CEO review
+  (fit, cost, numbers, trust, honesty, resilience, long-term value) with a verdict,
+  and three-option decisions. Clean-room rewrite of ckorhonen/claude-skills
+  `ceo-review` and alirezarezvani/claude-skills `ceo-advisor` (both MIT), without
+  the latter's Python scripts. See `cozyfounder/skills/cozy-founder-ceo/NOTICE.md`.
 - `cozyfounder` companion plugin (v1.0.0) in the same marketplace: 11
   markdown-only skills that test a business before launch - `cozy-founder-board`,
   `-competitors`, `-consumer`, `-pricing`, `-offer`, `-cfo`, `-marketing`,

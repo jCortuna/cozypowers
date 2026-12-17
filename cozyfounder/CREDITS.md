@@ -47,3 +47,10 @@ Copyright (c) 2026 Jake Schincariol
 The board lenses summarise ideas from *$100M Offers* (Alex Hormozi), *Zero to One*
 (Peter Thiel with Blake Masters) and *Steve Jobs* (Walter Isaacson) in our own
 words. No affiliation with or endorsement by these authors is implied.
+
+## cozy-founder-ceo
+
+The CEO skill is not from The Founder skill pack. It is a clean-room rewrite of
+`ckorhonen/claude-skills` `ceo-review` and `alirezarezvani/claude-skills`
+`ceo-advisor` (both MIT), without the latter's Python scripts. See
+`skills/cozy-founder-ceo/NOTICE.md`.
