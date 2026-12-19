@@ -2,7 +2,7 @@
 
 *Interfaces, but cozy.* Design-engineering skills for Claude Code, so generated UI stops looking generated. A companion plugin to [cozypowers](../README.md), living in the same marketplace and built to the same rules:
 
-- **Zero executable code.** No hooks, no scripts, no starter JS. Markdown plus one manifest.
+- **Zero executable code.** No hooks, no scripts, no starter JS. Markdown plus two small manifests (Claude Code and Antigravity).
 - **Zero network calls from the plugin.** Skills may *ask* the agent to look things up or fetch assets during your session, always with your approval.
 - **Auditable.** Every "run the scanner" step from the originals became a written procedure the agent follows by hand.
 
@@ -14,6 +14,7 @@ These are clean-room recreations of community design skills. See [CREDITS.md](CR
 | --- | --- | --- |
 | `design-engineering` | Motion decisions, easing and timing, component feel, gestures; UI reviews as Before/After/Why tables | Emil Kowalski |
 | `animate` | Building one animation correctly, gate first, with ready recipes | Emil Kowalski |
+| `micro-interactions` | 52 named micro-interactions (number roll, like button, success check, shared element, swipe deck...) with web, Jetpack Compose and SwiftUI recipes, reduced motion and haptics | Original to cozydesign |
 | `web-design-engineer` | Checkpointed visual builds (design read, declared system, v0, critique), 25 style recipes, redesign protocol | ConardLi (Garden) |
 | `landing-page-design` | Conversion structure and copy plus a strict visual system for landing pages | Elaya |
 | `video-to-superprompt` | Turning a reference video into a build-ready recreation prompt | Meng To |
@@ -47,6 +48,10 @@ Copy just this folder into your personal skills directory:
 ```bash
 cp -r cozydesign ~/.claude/skills/cozydesign
 ```
+
+### Antigravity
+
+This folder is also an Antigravity plugin (`plugin.json` at the root, skills in `skills/`). Copy the `cozydesign/` folder to `.agents/plugins/cozydesign/` in a workspace, or to `~/.gemini/config/plugins/` for every workspace. To use one skill without the plugin wrapper, copy its folder, for example `skills/micro-interactions`, into the workspace's `.agents/skills/` or into `~/.gemini/config/skills/`.
 
 ## Notes on overlap
 

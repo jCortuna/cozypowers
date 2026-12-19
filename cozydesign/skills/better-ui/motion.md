@@ -155,6 +155,8 @@ exit={{ opacity: 0, x: "-100%", transition: { duration: 0.2, ease: "easeOut" } }
 
 ## Contextual icon cross-fades
 
+Full icon swap, text swap and like-button recipes for web, Compose and SwiftUI live in the `micro-interactions` skill ([../micro-interactions/controls.md](../micro-interactions/controls.md), [../micro-interactions/feedback.md](../micro-interactions/feedback.md)).
+
 With Motion (import from `"motion/react"` if `motion` is installed, `"framer-motion"` if that is; follow neighboring imports if both):
 
 ```tsx

@@ -130,6 +130,8 @@ Reduced motion means fewer and gentler, not none.
 
 For button press, dropdown/popover, tooltip, modal, drawer, toast, accordion, stagger, hold-to-confirm, tab indicator, scroll reveal, drag-to-dismiss, crossfade masking, and library-free programmatic motion, start from [recipes.md](recipes.md) rather than a blank file.
 
+For named micro-interactions (number roll, like button, success check, error shake, shared element, page transition, swipe deck and 45 more) on web, Jetpack Compose or SwiftUI, use the `micro-interactions` skill: [../micro-interactions/SKILL.md](../micro-interactions/SKILL.md).
+
 ## Never ship
 
 | Never | Instead |
