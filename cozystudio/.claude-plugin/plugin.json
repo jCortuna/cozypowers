@@ -1,0 +1,8 @@
+{
+  "name": "cozystudio",
+  "description": "Client-driven automated dev team powered by cozypowers, cozydesign, and cozyfounder: interactive client intake, quota-resilient continuous build loop, visual architecture docs (ADRs, ERD, 3-level DFD & PFD), and strict read-only Security QA. Zero executable code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cozybara"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "example-feature",
+  "title": "Example Client Feature",
+  "branch": "studio/example-feature",
+  "phase": "PLANNING",
+  "current_task_id": null,
+  "review_round": 0,
+  "max_review_rounds": 3,
+  "task_retries": 0,
+  "max_task_retries": 3,
+  "revision_number": 0,
+  "paused_reason": null,
+  "resume_after": null,
+  "run_lease": {
+    "run_id": null,
+    "locked_at": null,
+    "ttl_minutes": 25
+  },
+  "last_commit": "",
+  "pr_number": null,
+  "updated_at": "2026-12-21T00:00:00Z"
+}
