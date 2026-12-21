@@ -1,0 +1,46 @@
+{
+  "display_name": "CozyStudio Conductor",
+  "description": "Runs every 30 minutes to drive active CozyStudio client briefs continuously through planning, atomic TDD building, code/UI review, strict Security QA, and Draft PR packaging with quota-aware pause and zero-touch auto-resume.",
+  "builtin": "schedule",
+  "restart_policy": "always",
+  "args": [
+    "CRON_TZ=Asia/Manila */30 * * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "You are the CozyStudio Conductor running an unattended tick in ${repo_dir}. Execute this exact protocol and exit cleanly: (1) Run `git fetch origin` and check for an active `studio/*` branch containing `studio/state.json`. If none exists, exit immediately. (2) Read `studio/state.json`. If `phase` is `INTAKE`, `AWAITING_CLIENT_APPROVAL`, `NEEDS_HUMAN_DECISION`, or `SHIPPED`, exit immediately without spawning subagents. (3) If `resume_after` is set and in the future, exit immediately. If `agy` is installed locally, run `agy usage --json`; if remaining quota is below 15%, write `paused_reason: \"quota_low\"` and `resume_after` from the reset timestamp into `studio/state.json`, commit & push `studio/<slug>`, and exit immediately. (4) Check `run_lease.locked_at`: if a lease is less than `ttl_minutes` (25) old, exit immediately to prevent overlapping ticks. Otherwise acquire a fresh lease (`run_id`, `locked_at`, clear `paused_reason`/`resume_after`), commit and push `studio/<slug>`. (5) Check `git status`: if dirty uncommitted files remain from an interrupted prior run, note them in `studio/handoff.md` and `git reset --hard <last_commit>`. (6) Dispatch exactly ONE specialist subagent matching `phase`: `PLANNING` -> `architect`; `BUILDING` -> `builder` (max 1-2 atomic tasks); `REVIEWING` -> `reviewer` (read-only); `SECURITY_QA` -> `security-qa` (read-only); `PACKAGING` -> `delivery-lead`. (7) Handle the specialist result: if `PERMISSION_DENIED`, log exact denied tool in `studio/handoff.md` and set `phase: \"NEEDS_HUMAN_DECISION\"`, `paused_reason: \"permission_denied\"`. If `architect` finishes, set `phase: \"BUILDING\"`. If `builder` reports `READY_FOR_REVIEW`, set `phase: \"REVIEWING\"` and `task_retries: 0`; if `TASK_FAILED`, increment `task_retries` (if `> max_task_retries`, set `NEEDS_HUMAN_DECISION`). If `reviewer` returns `APPROVE`, set `phase: \"SECURITY_QA\"`; if `BLOCK`, record blockers in `studio/handoff.md`, increment `review_round`, and route to `BUILDING` (or `NEEDS_HUMAN_DECISION` if `review_round > max_review_rounds`). If `security-qa` returns, ALWAYS write its full report to `docs/security/SECURITY-QA-REPORT.md`; if `VERDICT: PASS` (0 Critical, 0 High), set `phase: \"PACKAGING\"`; if `VERDICT: BLOCK`, record `[SEC-BLOCKER]` items in `studio/handoff.md`, increment `review_round`, and route to `BUILDING` (or `NEEDS_HUMAN_DECISION` if over cap). If `delivery-lead` returns `DELIVERY_READY`, record `pr_number` and set `phase: \"AWAITING_CLIENT_APPROVAL\"`. (8) Clear `run_lease.locked_at` and `run_id`, update `last_commit` and `updated_at`, commit and push `origin studio/<slug>`, and exit. Never push to `main`, never force-push, and never merge PRs."
+  ],
+  "arguments": [
+    {
+      "key": "repo_dir",
+      "description": "Target Git repository where CozyStudio runs",
+      "workspace_arg": {}
+    }
+  ],
+  "agent_permissions": {
+    "workspace_uris": [
+      "${repo_dir}"
+    ],
+    "access_grants": [
+      "read_file(${repo_dir})",
+      "write_file(${repo_dir})",
+      "command(git status)",
+      "command(git branch)",
+      "command(git fetch)",
+      "command(git checkout)",
+      "command(git add)",
+      "command(git commit)",
+      "command(git diff)",
+      "command(git log)",
+      "command(git rev-parse)",
+      "command(git reset)",
+      "command(regex:git push (-u )?origin studio/[a-zA-Z0-9._-]+)",
+      "command(gh pr view)",
+      "command(gh pr list)",
+      "command(gh pr create)",
+      "command(gh pr edit)",
+      "command(gh pr comment)",
+      "command(agy usage)"
+    ]
+  }
+}
