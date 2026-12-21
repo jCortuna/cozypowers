@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cozystudio",
+  "displayName": "CozyStudio",
+  "version": "1.0.0",
+  "description": "Client-driven automated dev team for Antigravity: interactive intake, quota-resilient continuous execution, visual docs (ADRs/ERD/3-level DFD & PFD), and strict Security QA.",
+  "suggestedPrompts": [
+    "/client-partner I have a new feature I want the studio to build",
+    "/security-qa-checklist Run a strict security QA audit on the current branch",
+    "Check studio/state.json and summarize where the current build stands"
+  ],
+  "author": {
+    "name": "Cozybara",
+    "url": "https://github.com/jCortuna/cozypowers"
+  },
+  "repository": "https://github.com/jCortuna/cozypowers",
+  "license": "MIT",
+  "keywords": [
+    "cozypowers",
+    "automation",
+    "dev-team",
+    "subagents",
+    "security-qa",
+    "architecture"
+  ]
+}
