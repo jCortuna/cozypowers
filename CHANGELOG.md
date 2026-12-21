@@ -5,6 +5,15 @@ All notable changes to cozypowers are documented here.
 ## [Unreleased]
 
 ### Added
+- `micro-interactions` skill in `cozydesign` (v1.1.0): 52 named micro-interactions
+  (number roll, like button, success check, error shake, toast, shared element,
+  page transition, swipe deck, pull to refresh and more), each with values plus
+  web (CSS, WAAPI, View Transitions), Jetpack Compose and SwiftUI recipes,
+  reduced-motion behaviour and a "never" line. Includes a frequency gate, a
+  native-first table, shared tokens with a spring conversion between SwiftUI and
+  Compose, and haptics per platform. Original to cozydesign; builds on `animate`.
+  `cozydesign` is now also packaged as an Antigravity plugin (`plugin.json`).
+  Pointers added from `animate`, `better-ui` and `better-accessibility`.
 - `cozyfounder` companion plugin (v1.0.0) in the same marketplace: 11
   markdown-only skills that test a business before launch - `cozy-founder-board`,
   `-competitors`, `-consumer`, `-pricing`, `-offer`, `-cfo`, `-marketing`,

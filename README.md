@@ -61,7 +61,7 @@ Design principles baked in: designs approved before code, plans in 2-15 minute t
 
 ### Companion plugin: cozydesign
 
-This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optional plugin in the same marketplace with 15 design-engineering skills (motion, layout, typography, color, accessibility, landing pages, taste memory, and interface reviews). It follows the same zero-code rules, and installing it is independent of cozypowers: `/plugin install cozydesign@cozypowers`.
+This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optional plugin in the same marketplace with 16 design-engineering skills (motion, cross-platform micro-interactions for web, Android and iOS, layout, typography, color, accessibility, landing pages, taste memory, and interface reviews). It follows the same zero-code rules, also installs as an Antigravity plugin, and installing it is independent of cozypowers: `/plugin install cozydesign@cozypowers`.
 
 ### Companion plugin: cozyfounder
 
@@ -162,6 +162,7 @@ find cozypowers -type f ! -name '*.md' ! -name '*.csv' ! -name '*.json' -not -pa
 # 2. Everything else is markdown, CSV data, or small JSON manifests.
 find cozypowers -type f -name '*.json'   # expect: plugin.json, marketplace.json,
                                          # cozydesign/.claude-plugin/plugin.json,
+                                         # cozydesign/plugin.json (Antigravity),
                                          # cozyfounder/.claude-plugin/plugin.json,
                                          # cozyfounder/plugin.json (Antigravity),
                                          # 2 inert data files under skills/designing-interfaces/data/

@@ -13,7 +13,7 @@
     {
       "name": "cozydesign",
       "source": "./cozydesign",
-      "description": "Design-engineering skills so generated interfaces stop looking generated: motion, layout, typography, color, accessibility, landing pages, taste memory, and evidence-based design reviews. Clean-room recreations of popular community design skills. No hooks, no scripts, no telemetry."
+      "description": "Design-engineering skills so generated interfaces stop looking generated: motion, cross-platform micro-interactions, layout, typography, color, accessibility, landing pages, taste memory, and evidence-based design reviews. Clean-room recreations of popular community design skills. No hooks, no scripts, no telemetry."
     },
     {
       "name": "cozyfounder",

@@ -77,6 +77,9 @@ Reduced means reduced, not eliminated - it targets vestibular triggers, not feed
 | Parallax | Slide/scale/zoom → opacity crossfade | Spinners and progress |
 | Autoplaying video, GIFs, looping decoration | Smooth scroll → instant jump | Instant state changes (hover color, focus ring) |
 | Spinning, large movement across the screen | Auto-rotating carousels → start paused | Brief functional feedback (press) |
+| Error shake | Shake → border and message color change | The error text itself |
+| Confetti and particle bursts | Burst → a static success icon | The success announcement |
+| Looping shimmer and marquees | Loop → static text or a still strip | Hold-to-confirm and progress fills |
 
 ## Autoplay and timed UI
 
