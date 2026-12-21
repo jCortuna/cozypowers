@@ -1,6 +1,6 @@
 {
   "name": "cozypowers",
-  "description": "Zero-code Claude Code plugins by Cozybara: cozypowers (lean solo-dev methodology), cozydesign (design-engineering skills) and cozyfounder (test a business before you launch it).",
+  "description": "Zero-code Claude Code and Antigravity plugins by Cozybara: cozypowers (lean solo-dev methodology), cozydesign (design-engineering skills), cozyfounder (test a business before you launch it), and cozystudio (client-driven automated dev team).",
   "owner": {
     "name": "Cozybara"
   },
@@ -19,6 +19,11 @@
       "name": "cozyfounder",
       "source": "./cozyfounder",
       "description": "Eleven skills that test a business before you launch it: a board of three framework lenses, a competitor scout, a simulated buyer panel, pricing, the offer, a CFO, marketing, brand, operations, a launch plan and a business plan with a computed verdict. Clean-room recreation of the founder-skill pack. No hooks, no scripts, no telemetry."
+    },
+    {
+      "name": "cozystudio",
+      "source": "./cozystudio",
+      "description": "Client-driven automated dev team for Antigravity powered by cozypowers, cozydesign, and cozyfounder: interactive intake, quota-resilient continuous build automation, visual architecture docs (ADRs, ERD, 3-level DFD & PFD), and strict read-only Security QA. No hooks, no scripts, no telemetry."
     }
   ]
 }

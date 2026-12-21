@@ -67,6 +67,10 @@ This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optiona
 
 **[cozyfounder](cozyfounder/README.md)** is a second optional plugin: eleven skills that test a business before you launch it - a board of three framework lenses, a competitor scout, a simulated buyer panel, pricing, the offer, a CFO, marketing, brand, operations, a launch plan and a business plan with a verdict decided by fixed checks. A markdown-only, hardened recreation of [The Founder skill](https://github.com/Jakeschincariol/founder-skill) (MIT); its Python tools became written procedures the agent follows by hand. It also installs as an Antigravity plugin. `/plugin install cozyfounder@cozypowers`.
 
+### Companion plugin: cozystudio
+
+**[cozystudio](cozystudio/README.md)** is a third optional plugin for Google Antigravity: a client-driven automated development team powered by `cozypowers`, `cozydesign`, and `cozyfounder`. Talk to `/client-partner` as the client, approve the brief, and a scheduled `studio-conductor` Automation dispatches five specialized subagents (`architect`, `builder`, read-only `reviewer`, strict read-only `security-qa`, and `delivery-lead`) continuously across quota refreshes until every gate, visual diagram (ERD, 3-level DFD/PFD), stack ADR, and Security QA report passes. Zero executable code — declarative `sidecar.json` + Markdown only. `/plugin install cozystudio@cozypowers`.
+
 Deliberately **not** included from the original inspiration: subagent-driven development with parallel agent dispatch and two-stage review, git-worktree parallelism, and the meta skill-authoring system. Those earn their keep on teams running long autonomous sessions; for one developer they are mostly ceremony. Add them later if you feel the absence.
 
 ## Installation
@@ -165,6 +169,10 @@ find cozypowers -type f -name '*.json'   # expect: plugin.json, marketplace.json
                                          # cozydesign/plugin.json (Antigravity),
                                          # cozyfounder/.claude-plugin/plugin.json,
                                          # cozyfounder/plugin.json (Antigravity),
+                                         # cozystudio/.claude-plugin/plugin.json,
+                                         # cozystudio/plugin.json (Antigravity),
+                                         # cozystudio/sidecars/studio-conductor/sidecar.json,
+                                         # cozystudio/templates/state.example.json,
                                          # 2 inert data files under skills/designing-interfaces/data/
                                          # and 2 inert example files under cozyfounder/skills/
 ```
