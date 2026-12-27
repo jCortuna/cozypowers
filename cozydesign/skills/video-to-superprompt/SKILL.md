@@ -7,6 +7,8 @@ description: Turn a reference video (a site walkthrough, app recording, motion d
 
 Convert a reference video into one paste-ready prompt detailed enough that someone could rebuild the experience **without ever seeing the video**. Default output is a single prompt unless the developer asks for an article, asset pack, or implementation brief.
 
+To build the movement now and prove it matches, use `match-motion` ([../match-motion/SKILL.md](../match-motion/SKILL.md)). This skill stops at the prompt.
+
 ## Workflow
 
 ### 1. Locate the source

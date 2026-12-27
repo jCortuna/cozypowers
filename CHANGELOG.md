@@ -5,6 +5,18 @@ All notable changes to cozypowers are documented here.
 ## [Unreleased]
 
 ### Added
+- `match-motion` skill in `cozydesign` (v1.2.0): copy an animation from a website,
+  video or GIF and prove the match - record on a stepped clock, write a motion spec,
+  build, record the copy the same way, compare, and repeat. Includes an easing table,
+  spring formulas, pass marks and a symptom-to-fix table. Adapted from Reanimate (MIT)
+  without its scripts; WebGL scenes are not covered.
+- `html-film` skill in `cozydesign` (v1.2.0): short videos built as an HTML page and
+  rendered to MP4 frame by frame, with a `film.seek(t)` contract, film motion values,
+  transitions, a shot plan and a review pass. Adapted from HyperFrames (Apache 2.0)
+  without its command line, catalog or usage reporting. Both skills need a scriptable
+  browser and `ffmpeg` on the developer's machine; the plugin still ships no
+  executable files. Pointers added from `animate`, `micro-interactions` and
+  `video-to-superprompt`.
 - `micro-interactions` skill in `cozydesign` (v1.1.0): 52 named micro-interactions
   (number roll, like button, success check, error shake, toast, shared element,
   page transition, swipe deck, pull to refresh and more), each with values plus

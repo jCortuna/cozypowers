@@ -15,6 +15,8 @@ These are clean-room recreations of community design skills. See [CREDITS.md](CR
 | `design-engineering` | Motion decisions, easing and timing, component feel, gestures; UI reviews as Before/After/Why tables | Emil Kowalski |
 | `animate` | Building one animation correctly, gate first, with ready recipes | Emil Kowalski |
 | `micro-interactions` | 52 named micro-interactions (number roll, like button, success check, shared element, swipe deck...) with web, Jetpack Compose and SwiftUI recipes, reduced motion and haptics | Original to cozydesign |
+| `match-motion` | Copying an animation from a website, video or GIF, then measuring the copy until timing, easing and order match | Niaz Morshed (Reanimate) |
+| `html-film` | Short videos made as an HTML page and rendered to MP4 frame by frame: launch clips, explainers, title cards | HeyGen (HyperFrames) |
 | `web-design-engineer` | Checkpointed visual builds (design read, declared system, v0, critique), 25 style recipes, redesign protocol | ConardLi (Garden) |
 | `landing-page-design` | Conversion structure and copy plus a strict visual system for landing pages | Elaya |
 | `video-to-superprompt` | Turning a reference video into a build-ready recreation prompt | Meng To |
@@ -53,12 +55,17 @@ cp -r cozydesign ~/.claude/skills/cozydesign
 
 This folder is also an Antigravity plugin (`plugin.json` at the root, skills in `skills/`). Copy the `cozydesign/` folder to `.agents/plugins/cozydesign/` in a workspace, or to `~/.gemini/config/plugins/` for every workspace. To use one skill without the plugin wrapper, copy its folder, for example `skills/micro-interactions`, into the workspace's `.agents/skills/` or into `~/.gemini/config/skills/`.
 
+## What two skills need
+
+`match-motion` and `html-film` ship as Markdown like the rest, but the work they describe needs tools on your machine: a browser the agent can script (such as Playwright) and `ffmpeg`. The agent writes short temporary scripts in your project while it works and asks before installing anything. The code samples in both skills are text for the agent to read and adapt; nothing in this plugin runs them.
+
 ## Notes on overlap
 
 Several sources hold opinions that differ slightly. The skill you invoke wins:
 
 - **Press scale:** `design-engineering` and `animate` use `scale(0.97)`; `better-ui` uses exactly `0.96`.
 - **Landing-page house style:** `landing-page-design` has strict font, gradient, and hero rules. If you've chosen a `web-design-engineer` style recipe or a `tastemaker` style lock, that governs look, while the landing-page structure, copy, spacing discipline, and ship checklist still apply.
+- **Film and interface motion:** `html-film` uses longer moves and ease-in exits on purpose. Those values are for video only; `animate` governs anything a person clicks.
 - **Reviews:** `web-design-engineer` scores designs on five dimensions; `better-interface` runs an evidence-based, file-and-line review; `tastemaker audit` hunts for AI-generated tells. Pick the lens you need.
 
 ## Memory files tastemaker writes
