@@ -132,7 +132,7 @@ For button press, dropdown/popover, tooltip, modal, drawer, toast, accordion, st
 
 For named micro-interactions (number roll, like button, success check, error shake, shared element, page transition, swipe deck and 45 more) on web, Jetpack Compose or SwiftUI, use the `micro-interactions` skill: [../micro-interactions/SKILL.md](../micro-interactions/SKILL.md).
 
-To copy a movement from a website, video or GIF, measure it first with the `match-motion` skill: [../match-motion/SKILL.md](../match-motion/SKILL.md). For a video file rather than an interface, use `html-film`: [../html-film/SKILL.md](../html-film/SKILL.md).
+To copy a movement from a website, video or GIF, measure it first with the `match-motion` skill: [../match-motion/SKILL.md](../match-motion/SKILL.md). For a video file rather than an interface, use `html-film`: [../html-film/SKILL.md](../html-film/SKILL.md). To judge motion that already exists, use `motion-review`: [../motion-review/SKILL.md](../motion-review/SKILL.md).
 
 ## Never ship
 

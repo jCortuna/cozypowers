@@ -5,7 +5,7 @@ description: Build one of 52 polished UI micro-interactions and transitions - nu
 
 # Micro-interactions
 
-Fifty-two recipes for the small transitions that make an interface feel made by hand, each written for three platforms. This skill builds; for deciding whether something should move at all on the web, its rules match the `animate` skill, and for reviewing motion that already exists use `design-engineering`. To reproduce an effect seen on a site or in a video, use `match-motion` ([../match-motion/SKILL.md](../match-motion/SKILL.md)).
+Fifty-two recipes for the small transitions that make an interface feel made by hand, each written for three platforms. This skill builds; for deciding whether something should move at all on the web, its rules match the `animate` skill, and for reviewing motion that already exists use `motion-review` ([../motion-review/SKILL.md](../motion-review/SKILL.md)). To reproduce an effect seen on a site or in a video, use `match-motion` ([../match-motion/SKILL.md](../match-motion/SKILL.md)).
 
 ## Hard rules
 

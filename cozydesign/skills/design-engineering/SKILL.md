@@ -17,6 +17,8 @@ Act as a design engineer: someone who writes the code *and* owns how it feels. W
 
 When reviewing UI code, output **one markdown table** with columns `Before | After | Why`, one row per issue. Never a list of "Before:/After:" lines.
 
+For a full, scored review of existing motion with a verdict, use `motion-review` ([../motion-review/SKILL.md](../motion-review/SKILL.md)); it judges against the rules in this skill.
+
 | Before | After | Why |
 | --- | --- | --- |
 | `transition: all 300ms` | `transition: transform 200ms ease-out` | Name the properties; `all` animates things you didn't intend |
