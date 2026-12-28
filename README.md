@@ -61,7 +61,7 @@ Design principles baked in: designs approved before code, plans in 2-15 minute t
 
 ### Companion plugin: cozydesign
 
-This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optional plugin in the same marketplace with 16 design-engineering skills (motion, cross-platform micro-interactions for web, Android and iOS, layout, typography, color, accessibility, landing pages, taste memory, and interface reviews). It follows the same zero-code rules, also installs as an Antigravity plugin, and installing it is independent of cozypowers: `/plugin install cozydesign@cozypowers`.
+This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optional plugin in the same marketplace with 18 design-engineering skills (motion, cross-platform micro-interactions for web, Android and iOS, copying and measuring a reference animation, HTML-to-video films, layout, typography, color, accessibility, landing pages, taste memory, and interface reviews). It follows the same zero-code rules, also installs as an Antigravity plugin, and installing it is independent of cozypowers: `/plugin install cozydesign@cozypowers`.
 
 ### Companion plugin: cozyfounder
 
@@ -194,3 +194,7 @@ The `designing-interfaces` corpus is derived from
 [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill),
 MIT © 2024 Next Level Builder. Full attribution, and a note on what was changed,
 in `skills/designing-interfaces/NOTICE.md`.
+
+Parts of cozydesign's `html-film` skill are adapted from
+[HyperFrames](https://github.com/heygen-com/hyperframes) and stay under Apache 2.0;
+see `cozydesign/CREDITS.md`.

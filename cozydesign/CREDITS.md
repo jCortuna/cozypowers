@@ -19,9 +19,22 @@ The ideas, structure, and many specific values (easing curves, spacing tokens, c
 
 Not included: the `designer-skills` chapter of the same video (Owl-Listener), which fell outside the requested set.
 
+## Adapted from Reanimate and HyperFrames
+
+These two skills came from outside the video above. Both were studied directly and rewritten in new words, with none of the original scripts, tools, blocks or assets.
+
+| cozydesign skill | Based on | Author | License | Source |
+| --- | --- | --- | --- | --- |
+| `match-motion` | `reanimate` skill: the record, spec, build, compare loop, fidelity levels, pass marks, pattern and fix tables | Niaz Morshed | MIT | https://github.com/NiazMorshed2007/reanimate |
+| `html-film` | `hyperframes` skill and references: the seekable timeline contract, motion values, transitions, shot spec, story beats and review pass | HeyGen | Apache 2.0 | https://github.com/heygen-com/hyperframes |
+
+**What changed.** `match-motion`: the TypeScript capture, comparison and WebGL tools are gone. A short sample recorder, an easing table and `ffmpeg` commands, all written for cozydesign, replace them; a frequency gate and reduced-motion check were added. `html-film`: the HyperFrames command line, `data-*` composition format, Studio, catalog, media services and usage reporting are gone. A plain `film.seek(t)` page contract, written for cozydesign, replaces them; the guidance was condensed, and accessibility rules were added.
+
+Neither project endorses cozydesign. HyperFrames and HeyGen are names of their owner, used here only to give credit.
+
 ## Upstream license notices
 
-The original projects are distributed under the MIT License with these copyright notices:
+Except for HyperFrames, covered below, the original projects are distributed under the MIT License with these copyright notices:
 
 - Copyright (c) 2026 Emil Kowalski
 - Copyright (c) 2026 ConardLi (garden-skills)
@@ -29,11 +42,14 @@ The original projects are distributed under the MIT License with these copyright
 - Copyright (c) 2026 Meng To
 - Copyright (c) 2026 Jakub Krehel
 - Copyright (c) 2026 codeswithroh
+- Copyright (c) 2026 Niaz Morshed (reanimate)
 
 > Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 >
 > The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+HyperFrames is licensed under the Apache License, Version 2.0. The full text is in [LICENSE-APACHE-2.0.md](LICENSE-APACHE-2.0.md). The parts of `html-film` adapted from it remain under that license, and the files were modified as described above.
 
 Brand and studio names used in the style recipes (Linear, Aesop, Pentagram, and others) identify publicly visible design styles for reference only; no affiliation or endorsement is implied, and no brand assets are included.
