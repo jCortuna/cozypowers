@@ -15,7 +15,7 @@ The ideas, structure, and many specific values (easing curves, spacing tokens, c
 | `better-accessibility`, `better-colors`, `better-layout`, `better-typography`, `better-ui`, `better-writing`, `better-interface`, `interface-review` | The `better-*` skills and `interface-review` | Jakub Krehel | https://github.com/jakubkrehel/skills |
 | `tastemaker` | `tastemaker` (incl. the vendored `ideagram` illustration workflow) | codeswithroh | https://github.com/codeswithroh/tastemaker |
 
-`micro-interactions` is original to cozydesign and is not part of the recreated set. It builds on the easing and timing values in `animate` and on public platform documentation (MDN and web.dev, Android Developers, Apple Developer).
+`micro-interactions` and `motion-review` are original to cozydesign and are not part of the recreated set. `motion-review` judges against the rules in `design-engineering`, `animate`, `micro-interactions` and `better-accessibility`, and reuses `match-motion`'s recording steps. It builds on the easing and timing values in `animate` and on public platform documentation (MDN and web.dev, Android Developers, Apple Developer).
 
 Not included: the `designer-skills` chapter of the same video (Owl-Listener), which fell outside the requested set.
 

@@ -11,6 +11,8 @@ Orchestration is all it owns. Accessibility rules belong to **better-accessibili
 
 Change-scoped review (uncommitted work, branches, pull requests) belongs to **interface-review**, which resolves the scope and classifies findings before handing back.
 
+When the interface's motion needs more than better-ui's polish checks (timing, easing, interruption, reduced motion, recorded frames), run **motion-review** ([../motion-review/SKILL.md](../motion-review/SKILL.md)) and bring its HIGH and MEDIUM findings into the one ranked table here. Its own verdict stays in its report; this skill's verdict still decides.
+
 ## Evidence, not taste
 
 Press hard on escalation triggers; leave deliberate project choices alone - both pull the same way. A trigger is a failure whatever the style guide says; a density, radius, or voice you merely dislike is not a finding. The bar for reporting is evidence. The bar for **Approve** is that you actually inspected what you claim. A short report from a real inspection beats a long padded one.

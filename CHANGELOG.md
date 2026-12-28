@@ -5,6 +5,14 @@ All notable changes to cozypowers are documented here.
 ## [Unreleased]
 
 ### Added
+- `motion-review` skill in `cozydesign` (v1.3.0): judges existing UI motion - code,
+  a diff, a live page or a screen recording - on ten criteria scored 1 to 5 (purpose,
+  timing, easing, sequence, spatial continuity, interruption, craft, performance,
+  reduced motion, consistency), with evidence for every finding, cheapest-fix
+  proposals and a Ship, Polish first or Rework verdict. Reuses `match-motion`'s
+  stepped recording for live pages. Pointers added from `animate`,
+  `design-engineering`, `micro-interactions`, `better-interface` and
+  `interface-review`.
 - `match-motion` skill in `cozydesign` (v1.2.0): copy an animation from a website,
   video or GIF and prove the match - record on a stepped clock, write a motion spec,
   build, record the copy the same way, compare, and repeat. Includes an easing table,

@@ -10,6 +10,8 @@ Reviews a **change**, not a screen. This skill owns the scope: resolve it, expan
 
 Correctness, tests, security, and performance belong to the project's general code review - name such a concern once and move on.
 
+When the change adds or alters animation, `motion-review` ([../motion-review/SKILL.md](../motion-review/SKILL.md)) can score it in depth; better-interface folds its findings in.
+
 ## The change, not the codebase
 
 The author is asking "did I make this worse?" Report what the change caused and stay mostly quiet about what it merely touched - three pre-existing findings is a courtesy; thirty is a different, unrequested review.
