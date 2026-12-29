@@ -10,7 +10,12 @@ short plan and get approval first.
 
 Core principle of this plugin: **zero executable code** — no hooks, no scripts,
 no telemetry. Markdown, inert CSV data, and small JSON manifests only; nothing
-in this repository can run. Preserve that in any change.
+in this repository can run, with one exception. Preserve that in any change.
+
+**The one exception is `cozymedia/`**, a separate companion plugin approved by the
+developer. Its skills need Python scripts to run models on a Colab GPU. They live only
+in `cozymedia/skills/*/scripts/` and run only when one of its skills is used. Even
+there: no hooks and no telemetry. Never add code anywhere else.
 
 The `designing-interfaces` skill carries a CSV design corpus ported from UI/UX Pro
 Max (MIT). Its upstream Python search engine was deliberately left out — see

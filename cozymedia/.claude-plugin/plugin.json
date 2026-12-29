@@ -1,0 +1,8 @@
+{
+  "name": "cozymedia",
+  "description": "Images, pose transfer and short video clips made with open-weight models on your own Google Colab GPU: create-image (Z-Image Turbo), copy-pose (Qwen-Image-Edit) and create-video (MiniMax H3). Unlike the other cozypowers plugins, it ships Python scripts, which run only when you use one of its skills. No hooks, no telemetry.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cozybara"
+  }
+}

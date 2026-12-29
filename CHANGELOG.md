@@ -5,6 +5,13 @@ All notable changes to cozypowers are documented here.
 ## [Unreleased]
 
 ### Added
+- `cozymedia` companion plugin (v1.0.0) in the same marketplace: `create-image`
+  (Z-Image Turbo), `copy-pose` (Qwen-Image-Edit-2511 with AnyPose) and `create-video`
+  (MiniMax H3 in ComfyUI), run on the user's own Google Colab GPU. **The first plugin
+  here with executable code**: six Python scripts, run only when a skill is used, with
+  no hooks and no telemetry. The zero-executable-code rule now names this one
+  exception; cozypowers, cozydesign and cozyfounder are unchanged. MiniMax H3's licence
+  excludes the US, UK, EU and South Korea.
 - `motion-review` skill in `cozydesign` (v1.3.0): judges existing UI motion - code,
   a diff, a live page or a screen recording - on ten criteria scored 1 to 5 (purpose,
   timing, easing, sequence, spatial continuity, interruption, craft, performance,

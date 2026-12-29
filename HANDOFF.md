@@ -24,6 +24,8 @@ third-party plugin code (hooks/scripts/telemetry) for security reasons.
 - Zero executable code. No hooks, no shell scripts, no binaries. Markdown + one
   JSON manifest only. This is the entire point — it must stay auditable in one
   sitting.
+- One later exception, approved by the developer: the separate `cozymedia/` plugin
+  carries Python scripts. See `CLAUDE.md`. Everything else stays code-free.
 - Zero network calls / telemetry.
 - Zero runtime dependencies.
 

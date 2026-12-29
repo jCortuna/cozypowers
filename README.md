@@ -6,7 +6,7 @@
 
 Third-party plugins can ship session hooks, shell scripts, and telemetry that execute on your machine. This plugin ships **none of that**:
 
-- **Zero executable code.** No hooks, no scripts, no binaries. Every file is markdown, inert CSV data, or a small JSON manifest - nothing that can run.
+- **Zero executable code.** No hooks, no scripts, no binaries. Every file is markdown, inert CSV data, or a small JSON manifest - nothing that can run. The one exception in this repository is the separate, optional [cozymedia](cozymedia/README.md) plugin, described below.
 - **Zero network calls.** Nothing phones home, ever.
 - **Zero dependencies.** Nothing is downloaded at install or run time.
 - **Auditable in minutes.** Eleven skills, ten commands, two small manifests. Read it all before installing - please do.
@@ -66,6 +66,10 @@ This repo also ships **[cozydesign](cozydesign/README.md)**, a separate, optiona
 ### Companion plugin: cozyfounder
 
 **[cozyfounder](cozyfounder/README.md)** is a second optional plugin: eleven skills that test a business before you launch it - a board of three framework lenses, a competitor scout, a simulated buyer panel, pricing, the offer, a CFO, marketing, brand, operations, a launch plan and a business plan with a verdict decided by fixed checks. A markdown-only, hardened recreation of [The Founder skill](https://github.com/Jakeschincariol/founder-skill) (MIT); its Python tools became written procedures the agent follows by hand. It also installs as an Antigravity plugin. `/plugin install cozyfounder@cozypowers`.
+
+### Companion plugin: cozymedia (contains code)
+
+**[cozymedia](cozymedia/README.md)** is a third optional plugin: `create-image`, `copy-pose` and `create-video`, which make images and short clips on your own Google Colab GPU. **It is the one plugin here that ships executable code**: six Python scripts, run only when you use one of its skills, with no hooks and no telemetry. Installing cozypowers copies this whole repository, so those files will be on your disk, but cozypowers never loads or runs them; delete the `cozymedia/` folder if you would rather not have them. `/plugin install cozymedia@cozypowers`.
 
 Deliberately **not** included from the original inspiration: subagent-driven development with parallel agent dispatch and two-stage review, git-worktree parallelism, and the meta skill-authoring system. Those earn their keep on teams running long autonomous sessions; for one developer they are mostly ceremony. Add them later if you feel the absence.
 
@@ -154,10 +158,14 @@ Skills also trigger on their own descriptions, and the slash commands invoke the
 ## Auditing this plugin
 
 ```bash
-# 1. Nothing executable. This is the load-bearing check.
-find cozypowers -type d \( -name hooks -o -name scripts \)     # expect: no output
-find cozypowers -type f ! -name '*.md' ! -name '*.csv' ! -name '*.json' -not -path "*/.git/*"
+# 1. Nothing executable outside cozymedia. This is the load-bearing check.
+find cozypowers -type d \( -name hooks -o -name scripts \) -not -path "*/cozymedia/*"
+                                                              # expect: no output
+find cozypowers -type f ! -name '*.md' ! -name '*.csv' ! -name '*.json' -not -path "*/.git/*" -not -path "*/cozymedia/*"
                                                               # expect: LICENSE, .gitignore
+
+# The exception: six Python scripts, worth reading before you install cozymedia.
+find cozypowers/cozymedia -type f -name '*.py'
 
 # 2. Everything else is markdown, CSV data, or small JSON manifests.
 find cozypowers -type f -name '*.json'   # expect: plugin.json, marketplace.json,
@@ -165,6 +173,7 @@ find cozypowers -type f -name '*.json'   # expect: plugin.json, marketplace.json
                                          # cozydesign/plugin.json (Antigravity),
                                          # cozyfounder/.claude-plugin/plugin.json,
                                          # cozyfounder/plugin.json (Antigravity),
+                                         # cozymedia/.claude-plugin/plugin.json,
                                          # 2 inert data files under skills/designing-interfaces/data/
                                          # and 2 inert example files under cozyfounder/skills/
 ```
@@ -172,18 +181,18 @@ find cozypowers -type f -name '*.json'   # expect: plugin.json, marketplace.json
 A note on URLs: the `designing-interfaces` corpus contains roughly 700 documentation
 links in its CSV files - `fonts.google.com`, `tailwindcss.com`, `learn.microsoft.com`
 and similar - so `grep -rn "http"` is no longer silent. They are inert strings in
-data files. There is no code in this plugin, so there is nothing here that could
+data files. There is no code in cozypowers itself, so there is nothing here that could
 fetch them; they are there for you to click if you want the source.
 
 That corpus was ported from [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
 Its upstream Python search engine was read and audited before being left out, and it
 was clean - stdlib only, no subprocess, no `eval`, no network calls, and a single
 opt-in write path with path-traversal and clobbering defences. It is omitted on
-principle, not suspicion: this plugin ships no executable code, and that rule applies
+principle, not suspicion: cozypowers ships no executable code, and that rule applies
 to good code too. `skills/designing-interfaces/NOTICE.md` records the details.
 
-If a future version of this plugin ever contains a `hooks/` or `scripts/` directory,
-or any file that can execute, that version was not written under these principles -
+If a future version of this repository ever contains a `hooks/` or `scripts/` directory,
+or any file that can execute, outside `cozymedia/`, that version was not written under these principles -
 read it before trusting it.
 
 ## License
@@ -198,3 +207,7 @@ in `skills/designing-interfaces/NOTICE.md`.
 Parts of cozydesign's `html-film` skill are adapted from
 [HyperFrames](https://github.com/heygen-com/hyperframes) and stay under Apache 2.0;
 see `cozydesign/CREDITS.md`.
+
+The models that cozymedia downloads have their own licences, and MiniMax H3 may not be
+used in the US, UK, EU or South Korea; see `cozymedia/README.md` and
+`cozymedia/CREDITS.md`.
